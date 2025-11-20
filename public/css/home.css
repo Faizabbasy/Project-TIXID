@@ -1,0 +1,13 @@
+.img-fluid {
+  max-width: 260px;
+  height: 400px;
+}
+
+.btn {
+    transition: 0.3s;
+}
+.btn:hover {
+    background-color: rgb(0, 146, 7);
+    color: white;
+}
+

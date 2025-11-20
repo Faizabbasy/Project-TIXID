@@ -1,0 +1,12 @@
+#btn-button {
+    transition: 0.3s;
+}
+#btn-button:hover {
+    background-color: grey;
+}
+.bbyg {
+    transition: 0.3s;
+}
+.bbyg:hover {
+    background-color: #022450 !important;
+}
